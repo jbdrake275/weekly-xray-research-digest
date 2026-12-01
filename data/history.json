@@ -95,6 +95,38 @@
       "category": "Uncategorized",
       "source": "crossref",
       "final_score": 23.12
+    },
+    {
+      "title": "X-SLAM: A Novel Freehand Portable X-Ray Computed Tomography Technology",
+      "doi": "10.3390/tomography12120167",
+      "publication_date": "2026-11-24",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 30.29
+    },
+    {
+      "title": "Multi-scale three-dimensional visualization and analysis of barley anatomy using X-ray computed tomography",
+      "doi": "10.64898/2026.11.25.769201",
+      "publication_date": "2026-11-27",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 29.35
+    },
+    {
+      "title": "Development and first performance evaluation of multi-element monolithic HPGe detector for X-ray spectroscopy",
+      "doi": "10.1016/j.nima.2026.171854",
+      "publication_date": "2026-12-01",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 24.8
+    },
+    {
+      "title": "Evaluation of Diagnostic Value of X-Ray, Multi- Detected Computed Tomography and Magnetic Resonance Imaging in Tibial Plateau Fractures and Associated Soft Tissue Injuries",
+      "doi": "10.32553/ijmbs.v10i11.3548",
+      "publication_date": "2026-11-24",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 23.64
     }
   ]
 }
