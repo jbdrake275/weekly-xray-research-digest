@@ -191,6 +191,38 @@
       "category": "Uncategorized",
       "source": "openalex",
       "final_score": 26.79
+    },
+    {
+      "title": "X-ray Induced Acoustic Computed Tomography: Research on the Function and Biomechanical Properties of Bone Tissue",
+      "doi": "10.1088/2057-1976/aece97",
+      "publication_date": "2026-12-15",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 30.43
+    },
+    {
+      "title": "Micro-Computed Tomography Beamline of the Australian Synchrotron: Elemental Contrast Imaging",
+      "doi": "10.3390/app162412641",
+      "publication_date": "2026-12-21",
+      "category": "Uncategorized",
+      "source": "crossref",
+      "final_score": 29.87
+    },
+    {
+      "title": "Conditional Diffusion with SpeeD for 3D Clinical and Low-dose CBCT Reconstruction",
+      "doi": "10.5281/zenodo.24933137",
+      "publication_date": "2026-12-07",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 25.33
+    },
+    {
+      "title": "Air-Processed Perovskite Absorbers for X-Ray Detection",
+      "doi": "10.3390/nano16241673",
+      "publication_date": "2026-12-16",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 23.74
     }
   ]
 }
