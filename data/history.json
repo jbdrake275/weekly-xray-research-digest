@@ -223,6 +223,38 @@
       "category": "Uncategorized",
       "source": "openalex",
       "final_score": 23.74
+    },
+    {
+      "title": "Fiat Luz",
+      "doi": "10.1002/9781394325047.ch7",
+      "publication_date": "2026-12-20",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 31.2
+    },
+    {
+      "title": "Soil Analysis Techniques Applied to Forensic Sciences",
+      "doi": "10.1002/9781394325047.ch11",
+      "publication_date": "2026-12-20",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 23.76
+    },
+    {
+      "title": "Layer-interface-guided semantic segmentation of Palace Museum lacquerware CT images for layer-wise structural reconstruction",
+      "doi": "10.1038/s40494-026-03214-y",
+      "publication_date": "2026-12-14",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 23.06
+    },
+    {
+      "title": "On the validity of background correction in polychromatic x-ray phase contrast imaging",
+      "doi": "10.1364/oe.618256",
+      "publication_date": "2026-12-16",
+      "category": "Uncategorized",
+      "source": "openalex",
+      "final_score": 22.92
     }
   ]
 }
